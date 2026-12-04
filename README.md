@@ -1,2 +1,2 @@
-# my-budget
-Offline-first personal budget management app
+# My Budget
+Static offline-first PWA. Upload all files to GitHub Pages root. Open in Safari, Add to Home Screen, then launch online once and test airplane mode. IndexedDB is local to the installed app; export JSON backups regularly. No Python database is imported automatically. Daily and weekly carryover reset monthly; monthly carryover starts from the first recorded month or setup month. Budget changes recalculate history. Balances are independent views, not additive. Dates use device local time. No server or authentication. Do not upload personal backups.
